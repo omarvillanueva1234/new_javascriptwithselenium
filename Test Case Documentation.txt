@@ -1,0 +1,16 @@
+1. Scenario Covered. 
+- Positive Login 
+	* Login using valid credential
+- Click First Email (Checking of Content)
+	* Click the First Scenario
+- Click Random Email (Checking of Content)
+	* Click Random Email
+- Compose message (validate using pop up message and sent fodler)
+	* Compose valid email with recipient, Subject, Body
+- Logout of user
+	* Logout of the user
+
+2. Negative scenario
+- Invalid Email
+- Invalid Password
+- Compose Email without recipient

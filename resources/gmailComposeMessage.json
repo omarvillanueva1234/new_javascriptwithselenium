@@ -1,0 +1,17 @@
+{
+    "recipient": [
+        "firstemail11@yopmail.com",
+        "secondemail22@yopmail.com",
+        "thirdemail33@yopmail.com"
+    ],
+    "subject": [
+        "Test Subject 1",
+        "Test Subject 2",
+        "Test Subject 3"
+    ],
+    "body": [
+        "This is the first test email body",
+        "This is the second test email body",
+        "This is the third test email body"
+    ]
+}
